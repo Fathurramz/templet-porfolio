@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio - Nama Kamu</title>
+    <meta name="description" content="Portfolio pribadi: About, Projects, Contact.">
+    <link rel="preload" as="image" href="assets/img/profile.jpg">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/profile.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#hero">MyPortfolio</a>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <img class="profile reveal" src="assets/img/profile.jpg" alt="Foto profil">
+                <div class="hero-text reveal">
+                    <h1>Nama Kamu</h1>
+                    <p>Developer yang fokus pada web dan mobile. Suka membangun produk yang bermanfaat dengan desain bersih dan performa cepat.</p>
+                    <div class="hero-cta">
+                        <a class="btn" href="https://github.com/username" target="_blank" rel="noopener">GitHub</a>
+                        <a class="btn btn-secondary" href="#projects">Lihat Projects</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="reveal">About Me</h2>
+                <p>Saya memiliki pengalaman membangun aplikasi web dan mobile. Stack utama yang sering saya gunakan:</p>
+                <div class="skills-logos reveal" role="list" aria-label="Skill logos">
+                    <div class="skill-item" role="listitem" title="HTML5">
+                        <i class="devicon-html5-plain colored" aria-hidden="true"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="CSS3">
+                        <i class="devicon-css3-plain colored" aria-hidden="true"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="JavaScript">
+                        <i class="devicon-javascript-plain colored" aria-hidden="true"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="PHP">
+                        <i class="devicon-php-plain colored" aria-hidden="true"></i>
+                        <span>PHP</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="MySQL">
+                        <i class="devicon-mysql-plain colored" aria-hidden="true"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="Flutter">
+                        <i class="devicon-flutter-plain colored" aria-hidden="true"></i>
+                        <span>Flutter</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="Dart">
+                        <i class="devicon-dart-plain colored" aria-hidden="true"></i>
+                        <span>Dart</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="Git">
+                        <i class="devicon-git-plain colored" aria-hidden="true"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="skill-item" role="listitem" title="GitHub">
+                        <i class="devicon-github-original" aria-hidden="true"></i>
+                        <span>GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="reveal">My Projects</h2>
+                <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+                    <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+                    <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+                    <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+                    <button class="filter-btn" data-filter="other" role="tab" aria-selected="false">Other</button>
+                </div>
+                <div class="project-grid">
+                    <div class="project-card reveal" data-tags="web,php">
+                        <img src="assets/img/proj1.png" alt="Website Kasir">
+                        <h3>Website Kasir</h3>
+                        <p>Aplikasi web kasir sederhana dengan PHP & MySQL.</p>
+                        <div class="actions">
+                            <a href="https://github.com/username/project1" target="_blank" rel="noopener">GitHub</a>
+                            <a href="https://project1-demo.com" target="_blank" rel="noopener">Live Demo</a>
+                            <a class="link" href="projects/project1.html">Detail</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-tags="mobile,flutter">
+                        <img src="assets/img/proj2.png" alt="Flutter Absensi Guru">
+                        <h3>Flutter Absensi Guru</h3>
+                        <p>Aplikasi mobile untuk absensi guru di sekolah.</p>
+                        <div class="actions">
+                            <a href="https://github.com/username/project2" target="_blank" rel="noopener">GitHub</a>
+                            <a class="link" href="projects/project2.html">Detail</a>
+                        </div>
+                    </div>
+
+                    <!-- Tambah lagi sesuai kebutuhan -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <p>Email: <a href="mailto:fathur@example.com">fathur@example.com</a></p>
+                <p>GitHub: <a href="https://github.com/username" target="_blank" rel="noopener">github.com/username</a></p>
+                <p>LinkedIn: <a href="https://linkedin.com/in/username" target="_blank" rel="noopener">linkedin.com/in/username</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© <span id="year"></span> Nama Kamu. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js" defer></script>
+    <button id="scrolltop" class="scrolltop" aria-label="Scroll to top" title="Back to top">↑</button>
+    
+</body>
+<!-- Upload gambar ke assets/img/: profile.jpg, proj1.png, proj2.png -->
+</html>
+
+
